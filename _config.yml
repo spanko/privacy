@@ -1,0 +1,8 @@
+title: 10 to 100 — Legal
+description: Public legal documents for 10 to 100
+theme: jekyll-theme-minimal
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md
+  - .gitignore
