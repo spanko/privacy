@@ -5,10 +5,10 @@ permalink: /privacy/
 
 # Privacy Policy
 
-**Effective date:** [EFFECTIVE_DATE]
-**Last updated:** [EFFECTIVE_DATE]
+**Effective date:** April 29, 2026
+**Last updated:** April 29, 2026
 
-This Privacy Policy explains how **[LEGAL_ENTITY]** ("we," "us," "our") collects, uses, stores, shares, and protects information when you use **10 to 100** — our mobile application, website at `tento100.com`, and the related backend services (collectively, the "Service").
+This Privacy Policy explains how **Placio Labs** ("we," "us," "our") collects, uses, stores, shares, and protects information when you use **10 to 100** — our mobile application, website at `tento100.com`, and the related backend services (collectively, the "Service").
 
 10 to 100 is a wellness and longevity application that aggregates data from your wearable devices and other health sources to generate a personalized daily plan. Because the Service depends on sensitive health-related information, we have designed it to collect the minimum necessary data, store it securely, and give you direct control over connections, retention, and deletion.
 
@@ -173,7 +173,7 @@ Depending on where you live, you may have additional rights, including:
 
 ### 9.1 California (CCPA / CPRA)
 
-If you are a California resident, you have the right to: know what personal information we collect and how we use it; access a copy of that information; request correction; request deletion; and limit our use of sensitive personal information. Health data is "sensitive personal information" under California law; we use it only for the purposes described in [§ 4](#4-how-we-use-information). We do not "sell" or "share" personal information as those terms are defined under California law. To exercise any right, contact us at [CONTACT_EMAIL].
+If you are a California resident, you have the right to: know what personal information we collect and how we use it; access a copy of that information; request correction; request deletion; and limit our use of sensitive personal information. Health data is "sensitive personal information" under California law; we use it only for the purposes described in [§ 4](#4-how-we-use-information). We do not "sell" or "share" personal information as those terms are defined under California law. To exercise any right, contact us at privacy@TenTo100.com.
 
 ### 9.2 EU / UK / EEA (GDPR / UK GDPR)
 
@@ -183,7 +183,7 @@ If you are in the EU, UK, or EEA, you have the right to: access; rectification; 
 
 We extend the same core rights — access, correction, deletion, export — to all users regardless of jurisdiction.
 
-To exercise any of these rights, email us at **[CONTACT_EMAIL]** from the email address associated with your account, or use the in-app controls. We will respond within the time period required by applicable law.
+To exercise any of these rights, email us at **privacy@TenTo100.com** from the email address associated with your account, or use the in-app controls. We will respond within the time period required by applicable law.
 
 ---
 
@@ -192,7 +192,7 @@ To exercise any of these rights, email us at **[CONTACT_EMAIL]** from the email 
 You can delete your 10 to 100 account at any time:
 
 1. From the app: **Settings → Account → Delete account.**
-2. Or by emailing **[CONTACT_EMAIL]** from the email address on your account.
+2. Or by emailing **privacy@TenTo100.com** from the email address on your account.
 
 When you delete your account, we will:
 
@@ -251,9 +251,8 @@ We comply with the WHOOP Developer API Terms of Use. We use WHOOP data only as n
 
 For privacy questions, requests, or complaints:
 
-**[LEGAL_ENTITY]**
-[POSTAL_ADDRESS]
-Email: **[CONTACT_EMAIL]**
+**Placio Labs**
+Email: **privacy@TenTo100.com**
 
 If you live in the EU/UK and we are required to designate a representative or data protection officer, that information will appear here before launch.
 
