@@ -17,3 +17,6 @@ Thumbs.db
 .idea/
 *.swp
 *~
+
+# Machine-local Claude notes — never committed
+CLAUDE.local.md
